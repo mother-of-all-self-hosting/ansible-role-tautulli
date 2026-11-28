@@ -65,6 +65,7 @@
               {{ tautulli_container_network }}
           register: tautulli_network_deletion_result
           changed_when: tautulli_container_network in tautulli_network_deletion_result.stdout
+          failed_when: tautulli_network_deletion_result.rc != 0 and 'not found' not in tautulli_network_deletion_result.stderr
 
 - name: Check existence of Tautulli local data path
   ansible.builtin.stat:

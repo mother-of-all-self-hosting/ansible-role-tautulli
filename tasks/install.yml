@@ -84,7 +84,7 @@
     tautulli_restart_necessary: >-
       {{
         tautulli_support_files_result.changed | default(false)
-        or tautulli_systemd_service_result.changed | default(false)
         or tautulli_container_image_pull_result_ansible_module.changed | default(false)
         or tautulli_container_image_pull_result_command.changed | default(false)
+        or tautulli_systemd_service_result.changed | default(false)
       }}

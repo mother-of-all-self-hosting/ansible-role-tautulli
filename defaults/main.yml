@@ -18,7 +18,7 @@ tautulli_data_path: "{{ tautulli_base_path }}/data"
 
 # renovate: datasource=docker depName=ghcr.io/tautulli/tautulli versioning=semver
 tautulli_version: v2.19.1
-tautulli_arch: amd64
+tautulli_architecture: amd64
 
 tautulli_uid: ""
 tautulli_gid: ""

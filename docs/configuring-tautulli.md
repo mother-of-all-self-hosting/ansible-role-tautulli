@@ -23,7 +23,7 @@ This is an [Ansible](https://www.ansible.com/) role which installs [Tautulli](ht
 
 Tautulli monitors the activity of a [Plex Media Server](https://www.plex.tv/), and keeps statistics and a history of what has been watched, by whom and on which device. It can also send notifications and newsletters.
 
-See the project's [documentation](https://github.com/Tautulli/Tautulli/wiki) to learn what Tautulli does and why it might be useful to you.
+See the project's [documentation](https://docs.tautulli.com/) to learn what Tautulli does and why it might be useful to you.
 
 ## Adjusting the playbook configuration
 

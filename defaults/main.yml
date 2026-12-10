@@ -222,7 +222,7 @@ tautulli_container_cleanup_command: |
   exit 1
 
 # Specify the timezone
-tautulli_environment_variables_tz: "Etc/UTC"
+tautulli_environment_variables_tz: UTC
 
 # Controls whether Tautulli's "Enable HTTP Proxy" setting is switched on, which makes it respect the
 # `X-Forwarded-*` headers of a reverse-proxy, so that the redirects it sends use the public scheme and hostname.

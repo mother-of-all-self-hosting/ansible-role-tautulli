@@ -43,13 +43,17 @@ pip3 install -r ./molecule/requirements.txt
 
 ## Scenarios
 
-Currently there is one testing scenario available.
+Currently these testing scenarios are available:
 
 ### `default`
 
 Tests a standard Tautulli installation.
 
 The scenario configures Tautulli with values it would not pick by itself, so that every assertion is attributable to the role: a path prefix, a timezone that is neither the role's default nor the test host's, a fixed API key, a uid the test image does not carry, and an additional volume whose marker file is read back from inside the container. It then asserts that the running Tautulli answers that API key under the prefix, reports the version [`defaults/main.yml`](../defaults/main.yml) pins, redirects to the public HTTPS URL when asked through a reverse-proxy, and keeps its database under the role's data path.
+
+### `default-stale-container`
+
+Tests that Tautulli is still considered to need a restart when its configuration changed, but the service was not restarted afterwards (e.g. because a previous run failed midway).
 
 ## Running
 

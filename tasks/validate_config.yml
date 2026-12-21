@@ -13,6 +13,8 @@
   when: "lookup('ansible.builtin.varnames', ('^' + item.old + '$'), wantlist=True) | length > 0"
   with_items:
     - { "old": "tautulli_arch", "new": "tautulli_architecture" }
+    - { "old": "tautulli_http_header_xss_protection", "new": "<removed> (deprecated; use tautulli_http_header_content_security_policy instead)" }
+    - { "old": "tautulli_floc_optout_enabled", "new": "<removed> (FLoC opt-out setting is obsolete)" }
 
 - name: Fail if required Tautulli settings not defined
   ansible.builtin.fail:
